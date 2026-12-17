@@ -1,0 +1,20 @@
+{
+  "name": "cclib",
+  "package": "cclib",
+  "version": "1.0.0",
+  "title": "مكتبة cclib للغة APL",
+  "description": "مكتبة cclib للغة APL. كلمات عربية للغة APL تلف حزمة cclib.",
+  "entry": "cclib_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cclib"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cclib"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cclib"
+}
